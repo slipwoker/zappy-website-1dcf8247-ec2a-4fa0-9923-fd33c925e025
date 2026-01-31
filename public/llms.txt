@@ -1,0 +1,53 @@
+# lanim-crm — Generative Engine Optimization Map
+
+> A software/technology business.
+
+---
+
+## Pages
+
+### Home
+https://lanim-crm-1dcf8247.zappy5.app
+
+### Product
+https://lanim-crm-1dcf8247.zappy5.app/product
+
+### Use Cases
+https://lanim-crm-1dcf8247.zappy5.app/use-cases
+
+### Contact
+https://lanim-crm-1dcf8247.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://lanim-crm-1dcf8247.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://lanim-crm-1dcf8247.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://lanim-crm-1dcf8247.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About lanim-crm
+lanim-crm is a business in the software/technology industry.
+
+## Target Audience
+property owners
+
+## Industry
+software/technology
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://lanim-crm-1dcf8247.zappy5.app/sitemap.xml
+- **Robots.txt**: https://lanim-crm-1dcf8247.zappy5.app/robots.txt

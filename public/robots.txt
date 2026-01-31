@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lanim-crm-1dcf8247.zappy5.app/sitemap.xml
